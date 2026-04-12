@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wael Shaaban - Software Engineer specializing in .NET Backend, ASP.NET Core, .NET MAUI, and Microservices. Based in Riyadh, Saudi Arabia.">
+    <meta name="keywords" content=".NET Developer, ASP.NET Core, C#, Software Engineer, Riyadh, Microservices, .NET MAUI, Blazor">
+    <meta name="author" content="Wael Shaaban">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Wael Shaaban | .NET Software Engineer">
+    <meta property="og:description" content="Software Engineer specializing in .NET Backend & Mobile Development">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wael-shaaban.github.io">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wael Shaaban | .NET Software Engineer">
+    <meta name="twitter:description" content="Software Engineer specializing in .NET Backend & Mobile Development">
+
+    <title>Wael Shaaban | .NET Software Engineer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Wael Shaaban",
+        "jobTitle": "Software Engineer",
+        "url": "https://wael-shaaban.github.io",
+        "email": "shaabanw85@gmail.com",
+        "sameAs": [
+            "https://linkedin.com/in/wael-shaaban-426737191",
+            "https://github.com/wael-shaaban"
+        ],
+        "knowsAbout": ["C#", "ASP.NET Core", ".NET MAUI", "Microservices", "Blazor"],
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Riyadh",
+            "addressCountry": "SA"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip Link -->
+    <a href="#about" class="skip-link">Skip to main content</a>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span><span class="logo-name">WS</span><span class="logo-bracket">/&gt;</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section id="hero" class="hero-section">
+        <div class="hero-particles" aria-hidden="true"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Available for opportunities
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Wael Shaaban</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <span class="typing-prefix">I build </span>
+                    <span id="typing-text" class="typing-text" aria-label="Rotating text: .NET Backend APIs, Cross-Platform Mobile Apps, Microservices Architectures, Blazor Web Applications"></span>
+                    <span class="typing-cursor" aria-hidden="true">|</span>
+                </div>
+                <p class="hero-description">
+                    Software Engineer specializing in the <strong>.NET ecosystem</strong> &mdash;
+                    from ASP.NET Core APIs and Microservices to .NET MAUI mobile applications.
+                    Based in Riyadh, Saudi Arabia.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="ph ph-code"></i> View My Work
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="ph ph-envelope"></i> Get in Touch
+                    </a>
+                    <a href="https://drive.google.com/file/d/15k8zNRX6L_oY_qqccuXR2m0YDnPVh8m-/view?usp=sharing" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
+                        <i class="ph ph-download-simple"></i> Resume
+                    </a>
+                </div>
+                <div class="hero-tech-strip" aria-label="Core technologies">
+                    <span class="tech-chip">C#</span>
+                    <span class="tech-chip">ASP.NET Core</span>
+                    <span class="tech-chip">.NET MAUI</span>
+                    <span class="tech-chip">Blazor</span>
+                    <span class="tech-chip">Microservices</span>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="code-window">
+                    <div class="code-window-bar">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-filename">Program.cs</span>
+                    </div>
+                    <pre class="code-content"><code><span class="kw">var</span> builder = WebApplication
+    .CreateBuilder(args);
+
+builder.Services
+    .<span class="fn">AddControllers</span>()
+    .<span class="fn">AddEndpointsApiExplorer</span>()
+    .<span class="fn">AddSwaggerGen</span>();
+
+<span class="kw">var</span> app = builder.<span class="fn">Build</span>();
+
+app.<span class="fn">UseHttpsRedirection</span>();
+app.<span class="fn">UseAuthorization</span>();
+app.<span class="fn">MapControllers</span>();
+
+app.<span class="fn">Run</span>();</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- ========== ABOUT ========== -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title" data-animate="fade-up">
+                    <span class="section-number">01.</span> About Me
+                </h2>
+                <div class="about-grid">
+                    <div class="about-image" data-animate="fade-up" data-delay="100">
+                        <div class="image-frame">
+                            <img src="assets/images/profile.jpg"
+                                 alt="Wael Shaaban - Software Engineer"
+                                 width="280" height="280" loading="lazy">
+                            <div class="image-border" aria-hidden="true"></div>
+                        </div>
+                    </div>
+                    <div class="about-text" data-animate="fade-up" data-delay="200">
+                        <p>
+                            I'm a Software Engineer with a passion for building robust, scalable
+                            backend systems and cross-platform mobile applications using the
+                            <strong>.NET ecosystem</strong>.
+                        </p>
+                        <p>
+                            Currently working at <strong>Binary Integrated Solution</strong> in Riyadh,
+                            where I develop and maintain the Facility Management System (FMS) &mdash;
+                            an enterprise application for managing facilities, assets, and maintenance
+                            operations using ASP.NET Core Web API and .NET MAUI.
+                        </p>
+                        <p>
+                            I'm particularly drawn to <strong>microservices architecture</strong> and
+                            enjoy designing distributed systems with technologies like RabbitMQ, Kafka,
+                            and the Saga pattern for managing complex workflows.
+                        </p>
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <i class="ph ph-map-pin"></i>
+                                <span>Riyadh, Saudi Arabia</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="ph ph-graduation-cap"></i>
+                                <span>BSc Software Engineering &bull; GPA 3.4/4.0</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="ph ph-translate"></i>
+                                <span>Arabic (Native) &bull; English (Intermediate)</span>
+                            </div>
+                            <div class="detail-item">
+                                <i class="ph ph-briefcase"></i>
+                                <span>Open to new opportunities</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS ========== -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title" data-animate="fade-up">
+                    <span class="section-number">02.</span> Technical Skills
+                </h2>
+                <div class="skills-grid">
+                    <div class="skill-category" data-animate="fade-up">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="ph ph-code"></i>
+                            </div>
+                            <h3>Languages & Frameworks</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-dot primary"></span> C#</li>
+                            <li><span class="skill-dot primary"></span> ASP.NET Core Web API</li>
+                            <li><span class="skill-dot primary"></span> .NET MAUI</li>
+                            <li><span class="skill-dot primary"></span> Blazor (Server & WASM)</li>
+                            <li><span class="skill-dot primary"></span> MVC .NET Core</li>
+                            <li><span class="skill-dot secondary"></span> HTML / CSS / XAML</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category" data-animate="fade-up" data-delay="100">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="ph ph-graph"></i>
+                            </div>
+                            <h3>Architecture & Patterns</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-dot primary"></span> Microservices Architecture</li>
+                            <li><span class="skill-dot primary"></span> Saga Pattern</li>
+                            <li><span class="skill-dot primary"></span> Ocelot API Gateway</li>
+                            <li><span class="skill-dot primary"></span> RESTful API Design</li>
+                            <li><span class="skill-dot secondary"></span> ADO.NET</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category" data-animate="fade-up" data-delay="200">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="ph ph-queue"></i>
+                            </div>
+                            <h3>Messaging & Integration</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-dot primary"></span> RabbitMQ</li>
+                            <li><span class="skill-dot primary"></span> Apache Kafka</li>
+                            <li><span class="skill-dot secondary"></span> REST API Integration</li>
+                            <li><span class="skill-dot secondary"></span> Third-Party API Integration</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-category" data-animate="fade-up" data-delay="300">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="ph ph-database"></i>
+                            </div>
+                            <h3>Data & DevOps</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><span class="skill-dot primary"></span> SQL Server</li>
+                            <li><span class="skill-dot primary"></span> SQLite</li>
+                            <li><span class="skill-dot secondary"></span> Docker</li>
+                            <li><span class="skill-dot secondary"></span> Jenkins CI/CD</li>
+                            <li><span class="skill-dot secondary"></span> Git & GitHub</li>
+                            <li><span class="skill-dot secondary"></span> Visual Studio</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EXPERIENCE ========== -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h2 class="section-title" data-animate="fade-up">
+                    <span class="section-number">03.</span> Experience
+                </h2>
+                <div class="timeline">
+                    <div class="timeline-item" data-animate="fade-up" data-delay="100">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>.NET Developer</h3>
+                                <span class="timeline-company">Binary Integrated Solution</span>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date">
+                                    <i class="ph ph-calendar"></i> January 2025 &mdash; Present
+                                </span>
+                                <span class="timeline-location">
+                                    <i class="ph ph-map-pin"></i> Riyadh, Saudi Arabia
+                                </span>
+                            </div>
+                            <ul class="timeline-details">
+                                <li>Developed and maintained the Facility Management System (FMS), an enterprise application for managing facilities, assets, and maintenance operations</li>
+                                <li>Built RESTful APIs using ASP.NET Core Web API to support mobile and web clients</li>
+                                <li>Developed cross-platform mobile application features using .NET MAUI for iOS and Android</li>
+                                <li>Designed and implemented database schemas and queries using SQL Server</li>
+                                <li>Integrated third-party APIs and services into the FMS platform</li>
+                                <li>Followed Agile development practices and used Git for version control</li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span class="tag">ASP.NET Core</span>
+                                <span class="tag">.NET MAUI</span>
+                                <span class="tag">C#</span>
+                                <span class="tag">SQL Server</span>
+                                <span class="tag">REST API</span>
+                                <span class="tag">Git</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS ========== -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title" data-animate="fade-up">
+                    <span class="section-number">04.</span> Featured Projects
+                </h2>
+
+                <div class="projects-grid">
+                    <!-- Featured: Mango Project -->
+                    <article class="project-card featured" data-animate="fade-up">
+                        <div class="project-image">
+                            <div class="project-image-placeholder">
+                                <i class="ph ph-graph"></i>
+                                <span>Microservices Architecture</span>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/wael-shaaban" target="_blank" rel="noopener noreferrer" aria-label="View source code on GitHub">
+                                        <i class="ph ph-github-logo"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-label">Featured Project</span>
+                            <h3 class="project-title">Mango &mdash; Restaurant Management</h3>
+                            <p class="project-description">
+                                A full microservices e-commerce platform with independent services for
+                                authentication, products, orders, coupons, rewards, and shopping cart.
+                                Features API Gateway routing via Ocelot and async messaging with RabbitMQ.
+                            </p>
+                            <div class="project-tech">
+                                <span>Microservices</span>
+                                <span>ASP.NET Core</span>
+                                <span>Ocelot</span>
+                                <span>RabbitMQ</span>
+                                <span>C#</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- POS Application -->
+                    <article class="project-card" data-animate="fade-up" data-delay="100">
+                        <div class="project-image">
+                            <div class="project-image-placeholder">
+                                <i class="ph ph-shopping-cart"></i>
+                                <span>Mobile POS</span>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/wael-shaaban/POS" target="_blank" rel="noopener noreferrer" aria-label="View POS source code on GitHub">
+                                        <i class="ph ph-github-logo"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">POS Application</h3>
+                            <p class="project-description">
+                                Cross-platform mobile e-commerce app supporting online and offline
+                                order processing with SQLite for local persistence and SQL Server
+                                for remote synchronization.
+                            </p>
+                            <div class="project-tech">
+                                <span>.NET MAUI</span>
+                                <span>C#</span>
+                                <span>SQLite</span>
+                                <span>SQL Server</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Netflix Clone -->
+                    <article class="project-card" data-animate="fade-up" data-delay="200">
+                        <div class="project-image">
+                            <div class="project-image-placeholder">
+                                <i class="ph ph-play"></i>
+                                <span>Streaming UI</span>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/wael-shaaban" target="_blank" rel="noopener noreferrer" aria-label="View Netflix Clone on GitHub">
+                                        <i class="ph ph-github-logo"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Netflix Clone</h3>
+                            <p class="project-description">
+                                Cross-platform mobile application replicating the Netflix streaming
+                                interface with REST API integration for dynamic content loading and
+                                media browsing.
+                            </p>
+                            <div class="project-tech">
+                                <span>.NET MAUI</span>
+                                <span>C#</span>
+                                <span>REST API</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Grocery Management -->
+                    <article class="project-card" data-animate="fade-up" data-delay="100">
+                        <div class="project-image">
+                            <div class="project-image-placeholder">
+                                <i class="ph ph-storefront"></i>
+                                <span>Inventory System</span>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/wael-shaaban" target="_blank" rel="noopener noreferrer" aria-label="View Grocery Management on GitHub">
+                                        <i class="ph ph-github-logo"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 class="project-title">Grocery Management System</h3>
+                            <p class="project-description">
+                                Inventory and sales management application for a grocery store,
+                                built with ASP.NET Core MVC and SQL Server for full CRUD operations
+                                and reporting.
+                            </p>
+                            <div class="project-tech">
+                                <span>ASP.NET Core</span>
+                                <span>MVC</span>
+                                <span>C#</span>
+                                <span>SQL Server</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Smart Home -->
+                    <article class="project-card" data-animate="fade-up" data-delay="200">
+                        <div class="project-image">
+                            <div class="project-image-placeholder">
+                                <i class="ph ph-house-line"></i>
+                                <span>IoT Control</span>
+                            </div>
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/wael-shaaban" target="_blank" rel="noopener noreferrer" aria-label="View Smart Home App on GitHub">
+                                        <i class="ph ph-github-logo"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-label">Graduation Project</span>
+                            <h3 class="project-title">Smart Home Application</h3>
+                            <p class="project-description">
+                                Cross-platform mobile app to control and automate smart home devices
+                                with real-time device communication and control features.
+                            </p>
+                            <div class="project-tech">
+                                <span>.NET MAUI</span>
+                                <span>C#</span>
+                                <span>REST API</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EDUCATION ========== -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <h2 class="section-title" data-animate="fade-up">
+                    <span class="section-number">05.</span> Education & Certification
+                </h2>
+                <div class="education-grid">
+                    <div class="education-card" data-animate="fade-up">
+                        <div class="edu-icon">
+                            <i class="ph ph-graduation-cap"></i>
+                        </div>
+                        <h3>BSc Computers & Information</h3>
+                        <span class="edu-subtitle">Software Engineering</span>
+                        <span class="edu-institution">Kafr El-Sheikh University, Egypt</span>
+                        <span class="edu-detail">GPA: 3.4 / 4.0 &bull; Dean's List: 2018&ndash;2022</span>
+                        <span class="edu-date">Sep 2018 &mdash; Jul 2022</span>
+                    </div>
+                    <div class="education-card" data-animate="fade-up" data-delay="150">
+                        <div class="edu-icon">
+                            <i class="ph ph-certificate"></i>
+                        </div>
+                        <h3>Software Development Track</h3>
+                        <span class="edu-subtitle">3-Month Intensive Program</span>
+                        <span class="edu-institution">Information Technology Institute (ITI)</span>
+                        <span class="edu-detail">Full-stack .NET development training</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title" data-animate="fade-up">
+                    <span class="section-number">06.</span> Get In Touch
+                </h2>
+                <div class="contact-content" data-animate="fade-up" data-delay="100">
+                    <p class="contact-description">
+                        I'm currently open to new opportunities and would love to hear about roles
+                        involving .NET backend development, mobile development, or microservices
+                        architecture. Feel free to reach out!
+                    </p>
+                    <div class="contact-methods">
+                        <a href="mailto:shaabanw85@gmail.com" class="contact-card">
+                            <i class="ph ph-envelope"></i>
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">shaabanw85@gmail.com</span>
+                        </a>
+                        <a href="tel:+966501200713" class="contact-card">
+                            <i class="ph ph-phone"></i>
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value">(+966) 501200713</span>
+                        </a>
+                        <a href="https://linkedin.com/in/wael-shaaban-426737191" class="contact-card" target="_blank" rel="noopener noreferrer">
+                            <i class="ph ph-linkedin-logo"></i>
+                            <span class="contact-label">LinkedIn</span>
+                            <span class="contact-value">Wael Shaaban</span>
+                        </a>
+                        <a href="https://github.com/wael-shaaban" class="contact-card" target="_blank" rel="noopener noreferrer">
+                            <i class="ph ph-github-logo"></i>
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-value">wael-shaaban</span>
+                        </a>
+                    </div>
+                    <a href="mailto:shaabanw85@gmail.com" class="btn btn-primary btn-large">
+                        <i class="ph ph-paper-plane-tilt"></i> Say Hello
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>Designed & Built by <strong>Wael Shaaban</strong></p>
+                <div class="footer-links">
+                    <a href="https://github.com/wael-shaaban" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="ph ph-github-logo"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/wael-shaaban-426737191" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="ph ph-linkedin-logo"></i>
+                    </a>
+                    <a href="mailto:shaabanw85@gmail.com" aria-label="Email">
+                        <i class="ph ph-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/scroll-animations.js"></script>
+</body>
+</html>
