@@ -1314,3 +1314,121 @@ button:focus-visible {
         left: calc(-1 * var(--space-6) - 5px);
     }
 }
+
+/* ============================================
+   WHATSAPP — CARD + FLOATING BUTTON
+   ============================================ */
+
+/* Contact card with WhatsApp brand color on hover */
+.contact-card-whatsapp:hover {
+    border-color: #25D366;
+    box-shadow: 0 8px 30px rgba(37, 211, 102, 0.18);
+}
+.contact-card-whatsapp i {
+    color: #25D366;
+}
+
+/* Floating action button — bottom right, always visible */
+.whatsapp-float {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #25D366;
+    color: #ffffff;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    z-index: 9999;
+    animation: whatsapp-pulse 2.2s infinite;
+}
+
+.whatsapp-float i {
+    font-size: 30px;
+    line-height: 1;
+    color: #ffffff;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 28px rgba(37, 211, 102, 0.55);
+    animation: none;
+}
+
+/* Tooltip — appears on hover (desktop only) */
+.whatsapp-tooltip {
+    position: absolute;
+    right: 70px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #111827;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: 8px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.whatsapp-tooltip::after {
+    content: "";
+    position: absolute;
+    left: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 6px solid transparent;
+    border-left-color: #111827;
+}
+
+.whatsapp-float:hover .whatsapp-tooltip {
+    opacity: 1;
+    transform: translateY(-50%) translateX(-4px);
+}
+
+/* Pulse animation — gentle ring effect */
+@keyframes whatsapp-pulse {
+    0% {
+        box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45),
+                    0 0 0 0 rgba(37, 211, 102, 0.55);
+    }
+    70% {
+        box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45),
+                    0 0 0 16px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45),
+                    0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
+/* Mobile — smaller button, hide tooltip */
+@media (max-width: 640px) {
+    .whatsapp-float {
+        right: 16px;
+        bottom: 16px;
+        width: 52px;
+        height: 52px;
+    }
+    .whatsapp-float i {
+        font-size: 28px;
+    }
+    .whatsapp-tooltip {
+        display: none;
+    }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .whatsapp-float {
+        animation: none;
+    }
+}
