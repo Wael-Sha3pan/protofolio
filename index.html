@@ -28,13 +28,8 @@
     <meta name="twitter:description" content=".NET Software Engineer in Riyadh: ASP.NET Core, microservices and .NET MAUI. Open to remote roles and relocation.">
     <meta name="twitter:image" content="https://waelaleraky.com/assets/images/og-image.png">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-    <!-- Phosphor Icons -->
-    <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+    <!-- Fonts (self-hosted) -->
+    <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 
     <!-- Styles -->
     <link rel="stylesheet" href="css/styles.css">
@@ -75,6 +70,31 @@
     </script>
 </head>
 <body>
+    <!-- Icons: Phosphor (MIT), inlined so no icon font or script is downloaded -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-briefcase" viewBox="0 0 256 256"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z"/></symbol>
+        <symbol id="i-calendar" viewBox="0 0 256 256"><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Zm-96-88v64a8,8,0,0,1-16,0V132.94l-4.42,2.22a8,8,0,0,1-7.16-14.32l16-8A8,8,0,0,1,112,120Zm59.16,30.45L152,176h16a8,8,0,0,1,0,16H136a8,8,0,0,1-6.4-12.8l28.78-38.37A8,8,0,1,0,145.07,132a8,8,0,1,1-13.85-8A24,24,0,0,1,176,136,23.76,23.76,0,0,1,171.16,150.45Z"/></symbol>
+        <symbol id="i-certificate" viewBox="0 0 256 256"><path d="M128,136a8,8,0,0,1-8,8H72a8,8,0,0,1,0-16h48A8,8,0,0,1,128,136Zm-8-40H72a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Zm112,65.47V224A8,8,0,0,1,220,231l-24-13.74L172,231A8,8,0,0,1,160,224V200H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216a16,16,0,0,1,16,16V86.53a51.88,51.88,0,0,1,0,74.94ZM160,184V161.47A52,52,0,0,1,216,76V56H40V184Zm56-12a51.88,51.88,0,0,1-40,0v38.22l16-9.16a8,8,0,0,1,7.94,0l16,9.16Zm16-48a36,36,0,1,0-36,36A36,36,0,0,0,232,124Z"/></symbol>
+        <symbol id="i-code" viewBox="0 0 256 256"><path d="M69.12,94.15,28.5,128l40.62,33.85a8,8,0,1,1-10.24,12.29l-48-40a8,8,0,0,1,0-12.29l48-40a8,8,0,0,1,10.24,12.3Zm176,27.7-48-40a8,8,0,1,0-10.24,12.3L227.5,128l-40.62,33.85a8,8,0,1,0,10.24,12.29l48-40a8,8,0,0,0,0-12.29ZM162.73,32.48a8,8,0,0,0-10.25,4.79l-64,176a8,8,0,0,0,4.79,10.26A8.14,8.14,0,0,0,96,224a8,8,0,0,0,7.52-5.27l64-176A8,8,0,0,0,162.73,32.48Z"/></symbol>
+        <symbol id="i-database" viewBox="0 0 256 256"><path d="M128,24C74.17,24,32,48.6,32,80v96c0,31.4,42.17,56,96,56s96-24.6,96-56V80C224,48.6,181.83,24,128,24Zm80,104c0,9.62-7.88,19.43-21.61,26.92C170.93,163.35,150.19,168,128,168s-42.93-4.65-58.39-13.08C55.88,147.43,48,137.62,48,128V111.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64ZM69.61,53.08C85.07,44.65,105.81,40,128,40s42.93,4.65,58.39,13.08C200.12,60.57,208,70.38,208,80s-7.88,19.43-21.61,26.92C170.93,115.35,150.19,120,128,120s-42.93-4.65-58.39-13.08C55.88,99.43,48,89.62,48,80S55.88,60.57,69.61,53.08ZM186.39,202.92C170.93,211.35,150.19,216,128,216s-42.93-4.65-58.39-13.08C55.88,195.43,48,185.62,48,176V159.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64V176C208,185.62,200.12,195.43,186.39,202.92Z"/></symbol>
+        <symbol id="i-download-simple" viewBox="0 0 256 256"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40a8,8,0,0,0-11.32-11.32L136,124.69V32a8,8,0,0,0-16,0v92.69L93.66,98.34a8,8,0,0,0-11.32,11.32Z"/></symbol>
+        <symbol id="i-envelope" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48Zm-96,85.15L52.57,64H203.43ZM98.71,128,40,181.81V74.19Zm11.84,10.85,12,11.05a8,8,0,0,0,10.82,0l12-11.05,58,53.15H52.57ZM157.29,128,216,74.18V181.82Z"/></symbol>
+        <symbol id="i-github-logo" viewBox="0 0 256 256"><path d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z"/></symbol>
+        <symbol id="i-graduation-cap" viewBox="0 0 256 256"><path d="M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z"/></symbol>
+        <symbol id="i-graph" viewBox="0 0 256 256"><path d="M200,152a31.84,31.84,0,0,0-19.53,6.68l-23.11-18A31.65,31.65,0,0,0,160,128c0-.74,0-1.48-.08-2.21l13.23-4.41A32,32,0,1,0,168,104c0,.74,0,1.48.08,2.21l-13.23,4.41A32,32,0,0,0,128,96a32.59,32.59,0,0,0-5.27.44L115.89,81A32,32,0,1,0,96,88a32.59,32.59,0,0,0,5.27-.44l6.84,15.4a31.92,31.92,0,0,0-8.57,39.64L73.83,165.44a32.06,32.06,0,1,0,10.63,12l25.71-22.84a31.91,31.91,0,0,0,37.36-1.24l23.11,18A31.65,31.65,0,0,0,168,184a32,32,0,1,0,32-32Zm0-64a16,16,0,1,1-16,16A16,16,0,0,1,200,88ZM80,56A16,16,0,1,1,96,72,16,16,0,0,1,80,56ZM56,208a16,16,0,1,1,16-16A16,16,0,0,1,56,208Zm56-80a16,16,0,1,1,16,16A16,16,0,0,1,112,128Zm88,72a16,16,0,1,1,16-16A16,16,0,0,1,200,200Z"/></symbol>
+        <symbol id="i-house-line" viewBox="0 0 256 256"><path d="M240,208H224V136l2.34,2.34A8,8,0,0,0,237.66,127L139.31,28.68a16,16,0,0,0-22.62,0L18.34,127a8,8,0,0,0,11.32,11.31L32,136v72H16a8,8,0,0,0,0,16H240a8,8,0,0,0,0-16ZM48,120l80-80,80,80v88H160V152a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8v56H48Zm96,88H112V160h32Z"/></symbol>
+        <symbol id="i-linkedin-logo" viewBox="0 0 256 256"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></symbol>
+        <symbol id="i-map-pin" viewBox="0 0 256 256"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol>
+        <symbol id="i-paper-plane-tilt" viewBox="0 0 256 256"><path d="M227.32,28.68a16,16,0,0,0-15.66-4.08l-.15,0L19.57,82.84a16,16,0,0,0-2.49,29.8L102,154l41.3,84.87A15.86,15.86,0,0,0,157.74,248q.69,0,1.38-.06a15.88,15.88,0,0,0,14-11.51l58.2-191.94c0-.05,0-.1,0-.15A16,16,0,0,0,227.32,28.68ZM157.83,231.85l-.05.14,0-.07-40.06-82.3,48-48a8,8,0,0,0-11.31-11.31l-48,48L24.08,98.25l-.07,0,.14,0L216,40Z"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 256 256"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></symbol>
+        <symbol id="i-play" viewBox="0 0 256 256"><path d="M232.4,114.49,88.32,26.35a16,16,0,0,0-16.2-.3A15.86,15.86,0,0,0,64,39.87V216.13A15.94,15.94,0,0,0,80,232a16.07,16.07,0,0,0,8.36-2.35L232.4,141.51a15.81,15.81,0,0,0,0-27ZM80,215.94V40l143.83,88Z"/></symbol>
+        <symbol id="i-queue" viewBox="0 0 256 256"><path d="M32,64a8,8,0,0,1,8-8H216a8,8,0,0,1,0,16H40A8,8,0,0,1,32,64Zm104,56H40a8,8,0,0,0,0,16h96a8,8,0,0,0,0-16Zm0,64H40a8,8,0,0,0,0,16h96a8,8,0,0,0,0-16Zm112-24a8,8,0,0,1-3.76,6.78l-64,40A8,8,0,0,1,168,200V120a8,8,0,0,1,12.24-6.78l64,40A8,8,0,0,1,248,160Zm-23.09,0L184,134.43v51.14Z"/></symbol>
+        <symbol id="i-robot" viewBox="0 0 256 256"><path d="M200,48H136V16a8,8,0,0,0-16,0V48H56A32,32,0,0,0,24,80V192a32,32,0,0,0,32,32H200a32,32,0,0,0,32-32V80A32,32,0,0,0,200,48Zm16,144a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V80A16,16,0,0,1,56,64H200a16,16,0,0,1,16,16Zm-52-56H92a28,28,0,0,0,0,56h72a28,28,0,0,0,0-56Zm-24,16v24H116V152ZM80,164a12,12,0,0,1,12-12h8v24H92A12,12,0,0,1,80,164Zm84,12h-8V152h8a12,12,0,0,1,0,24ZM72,108a12,12,0,1,1,12,12A12,12,0,0,1,72,108Zm88,0a12,12,0,1,1,12,12A12,12,0,0,1,160,108Z"/></symbol>
+        <symbol id="i-shopping-cart" viewBox="0 0 256 256"><path d="M230.14,58.87A8,8,0,0,0,224,56H62.68L56.6,22.57A8,8,0,0,0,48.73,16H24a8,8,0,0,0,0,16h18L67.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,160,204a28,28,0,1,0,28-28H91.17a8,8,0,0,1-7.87-6.57L80.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,230.14,58.87ZM104,204a12,12,0,1,1-12-12A12,12,0,0,1,104,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,200,204Zm4-74.57A8,8,0,0,1,196.1,136H77.22L65.59,72H214.41Z"/></symbol>
+        <symbol id="i-storefront" viewBox="0 0 256 256"><path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96h0v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm4.93-75.8a8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48v8A24,24,0,0,1,204.93,132.2Z"/></symbol>
+        <symbol id="i-translate" viewBox="0 0 256 256"><path d="M247.15,212.42l-56-112a8,8,0,0,0-14.31,0l-21.71,43.43A88,88,0,0,1,108,126.93,103.65,103.65,0,0,0,135.69,64H160a8,8,0,0,0,0-16H104V32a8,8,0,0,0-16,0V48H32a8,8,0,0,0,0,16h87.63A87.76,87.76,0,0,1,96,116.35a87.74,87.74,0,0,1-19-31,8,8,0,1,0-15.08,5.34A103.63,103.63,0,0,0,84,127a87.55,87.55,0,0,1-52,17,8,8,0,0,0,0,16,103.46,103.46,0,0,0,64-22.08,104.18,104.18,0,0,0,51.44,21.31l-26.6,53.19a8,8,0,0,0,14.31,7.16L148.94,192h70.11l13.79,27.58A8,8,0,0,0,240,224a8,8,0,0,0,7.15-11.58ZM156.94,176,184,121.89,211.05,176Z"/></symbol>
+        <symbol id="i-whatsapp-logo" viewBox="0 0 256 256"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
+    </svg>
     <!-- Skip Link -->
     <a href="#about" class="skip-link">Skip to main content</a>
 
@@ -111,7 +131,7 @@
                         Available for opportunities
                     </span>
                     <span class="hero-location">
-                        <i class="ph ph-map-pin"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg>
                         Riyadh, Saudi Arabia &middot; Open to remote and relocation
                     </span>
                 </div>
@@ -129,13 +149,13 @@
                 </p>
                 <div class="hero-cta">
                     <a href="assets/resume/Wael_Shaaban_Resume.pdf" class="btn btn-primary" download>
-                        <i class="ph ph-download-simple"></i> Download CV (PDF)
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download-simple"/></svg> Download CV (PDF)
                     </a>
                     <a href="mailto:shaabanw85@gmail.com" class="btn btn-outline">
-                        <i class="ph ph-envelope"></i> Email me
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-envelope"/></svg> Email me
                     </a>
                     <a href="https://www.linkedin.com/in/wael-shaaban-426737191" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">
-                        <i class="ph ph-linkedin-logo"></i> LinkedIn
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin-logo"/></svg> LinkedIn
                     </a>
                 </div>
                 <div class="hero-tech-strip" aria-label="Core technologies">
@@ -184,9 +204,12 @@ app.<span class="fn">Run</span>();</code></pre>
                 <div class="about-grid">
                     <div class="about-image" data-animate="fade-up" data-delay="100">
                         <div class="image-frame">
-                            <img src="assets/images/profile.jpg"
-                                 alt="Wael Shaaban - Software Engineer"
-                                 width="280" height="280" loading="lazy">
+                            <picture>
+                                <source srcset="assets/images/profile.webp" type="image/webp">
+                                <img src="assets/images/profile-560.jpg"
+                                     alt="Portrait of Wael Shaaban"
+                                     width="280" height="280" loading="lazy" decoding="async">
+                            </picture>
                             <div class="image-border" aria-hidden="true"></div>
                         </div>
                     </div>
@@ -209,19 +232,19 @@ app.<span class="fn">Run</span>();</code></pre>
                         </p>
                         <div class="about-details">
                             <div class="detail-item">
-                                <i class="ph ph-map-pin"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg>
                                 <span>Riyadh, Saudi Arabia</span>
                             </div>
                             <div class="detail-item">
-                                <i class="ph ph-graduation-cap"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-graduation-cap"/></svg>
                                 <span>BSc Software Engineering &bull; GPA 3.4/4.0</span>
                             </div>
                             <div class="detail-item">
-                                <i class="ph ph-translate"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-translate"/></svg>
                                 <span>Arabic (Native) &bull; English (Intermediate)</span>
                             </div>
                             <div class="detail-item">
-                                <i class="ph ph-briefcase"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-briefcase"/></svg>
                                 <span>Open to new opportunities</span>
                             </div>
                         </div>
@@ -240,7 +263,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     <div class="skill-category" data-animate="fade-up">
                         <div class="category-header">
                             <div class="category-icon">
-                                <i class="ph ph-code"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-code"/></svg>
                             </div>
                             <h3>Languages & Frameworks</h3>
                         </div>
@@ -257,7 +280,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     <div class="skill-category" data-animate="fade-up" data-delay="100">
                         <div class="category-header">
                             <div class="category-icon">
-                                <i class="ph ph-graph"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-graph"/></svg>
                             </div>
                             <h3>Architecture & Patterns</h3>
                         </div>
@@ -273,7 +296,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     <div class="skill-category" data-animate="fade-up" data-delay="200">
                         <div class="category-header">
                             <div class="category-icon">
-                                <i class="ph ph-queue"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-queue"/></svg>
                             </div>
                             <h3>Messaging & Integration</h3>
                         </div>
@@ -288,7 +311,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     <div class="skill-category" data-animate="fade-up" data-delay="300">
                         <div class="category-header">
                             <div class="category-icon">
-                                <i class="ph ph-database"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-database"/></svg>
                             </div>
                             <h3>Data & DevOps</h3>
                         </div>
@@ -305,7 +328,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     <div class="skill-category skill-category-wide" data-animate="fade-up" data-delay="400">
                         <div class="category-header">
                             <div class="category-icon">
-                                <i class="ph ph-robot"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-robot"/></svg>
                             </div>
                             <h3>AI &amp; Agents</h3>
                         </div>
@@ -338,10 +361,10 @@ app.<span class="fn">Run</span>();</code></pre>
                             </div>
                             <div class="timeline-meta">
                                 <span class="timeline-date">
-                                    <i class="ph ph-calendar"></i> January 2025 &mdash; Present
+                                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg> January 2025 &mdash; Present
                                 </span>
                                 <span class="timeline-location">
-                                    <i class="ph ph-map-pin"></i> Riyadh, Saudi Arabia
+                                    <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg> Riyadh, Saudi Arabia
                                 </span>
                             </div>
                             <!-- TODO (Wael): every bullet below is true to what the site already said,
@@ -386,7 +409,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     <article class="project-card featured" data-animate="fade-up">
                         <div class="project-image">
                             <div class="project-image-placeholder">
-                                <i class="ph ph-graph"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-graph"/></svg>
                                 <span>Microservices Architecture</span>
                             </div>
                         </div>
@@ -411,7 +434,7 @@ app.<span class="fn">Run</span>();</code></pre>
                                 <span>C#</span>
                             </div>
                             <a class="project-link" href="https://github.com/wael-shaaban/Mango" target="_blank" rel="noopener noreferrer">
-                                <i class="ph ph-github-logo"></i> Source code<span class="visually-hidden"> for Mango (opens GitHub)</span>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github-logo"/></svg> Source code<span class="visually-hidden"> for Mango (opens GitHub)</span>
                             </a>
 
                         </div>
@@ -421,7 +444,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     <article class="project-card" data-animate="fade-up" data-delay="100">
                         <div class="project-image">
                             <div class="project-image-placeholder">
-                                <i class="ph ph-shopping-cart"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shopping-cart"/></svg>
                                 <span>Mobile POS</span>
                             </div>
                         </div>
@@ -439,7 +462,7 @@ app.<span class="fn">Run</span>();</code></pre>
                                 <span>SQL Server</span>
                             </div>
                             <a class="project-link" href="https://github.com/wael-shaaban/POS" target="_blank" rel="noopener noreferrer">
-                                <i class="ph ph-github-logo"></i> Source code<span class="visually-hidden"> for POS Application (opens GitHub)</span>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github-logo"/></svg> Source code<span class="visually-hidden"> for POS Application (opens GitHub)</span>
                             </a>
 
                         </div>
@@ -449,7 +472,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     <article class="project-card" data-animate="fade-up" data-delay="200">
                         <div class="project-image">
                             <div class="project-image-placeholder">
-                                <i class="ph ph-play"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-play"/></svg>
                                 <span>Streaming UI</span>
                             </div>
                         </div>
@@ -465,7 +488,7 @@ app.<span class="fn">Run</span>();</code></pre>
                                 <span>REST API</span>
                             </div>
                             <a class="project-link" href="https://github.com/wael-shaaban/CloneNetflix" target="_blank" rel="noopener noreferrer">
-                                <i class="ph ph-github-logo"></i> Source code<span class="visually-hidden"> for Netflix Clone (opens GitHub)</span>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github-logo"/></svg> Source code<span class="visually-hidden"> for Netflix Clone (opens GitHub)</span>
                             </a>
 
                         </div>
@@ -475,7 +498,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     <article class="project-card" data-animate="fade-up" data-delay="100">
                         <div class="project-image">
                             <div class="project-image-placeholder">
-                                <i class="ph ph-storefront"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-storefront"/></svg>
                                 <span>Inventory System</span>
                             </div>
                         </div>
@@ -502,7 +525,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     <article class="project-card" data-animate="fade-up" data-delay="200">
                         <div class="project-image">
                             <div class="project-image-placeholder">
-                                <i class="ph ph-house-line"></i>
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-house-line"/></svg>
                                 <span>IoT Control</span>
                             </div>
                         </div>
@@ -535,7 +558,7 @@ app.<span class="fn">Run</span>();</code></pre>
                 <div class="education-grid">
                     <div class="education-card" data-animate="fade-up">
                         <div class="edu-icon">
-                            <i class="ph ph-graduation-cap"></i>
+                            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-graduation-cap"/></svg>
                         </div>
                         <h3>BSc Computers & Information</h3>
                         <span class="edu-subtitle">Software Engineering</span>
@@ -545,7 +568,7 @@ app.<span class="fn">Run</span>();</code></pre>
                     </div>
                     <div class="education-card" data-animate="fade-up" data-delay="150">
                         <div class="edu-icon">
-                            <i class="ph ph-certificate"></i>
+                            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-certificate"/></svg>
                         </div>
                         <h3>Software Development Track</h3>
                         <span class="edu-subtitle">3-Month Intensive Program</span>
@@ -570,33 +593,33 @@ app.<span class="fn">Run</span>();</code></pre>
                     </p>
                     <div class="contact-methods">
                         <a href="mailto:shaabanw85@gmail.com" class="contact-card">
-                            <i class="ph ph-envelope"></i>
+                            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-envelope"/></svg>
                             <span class="contact-label">Email</span>
                             <span class="contact-value">shaabanw85@gmail.com</span>
                         </a>
                         <a href="tel:+966501200713" class="contact-card">
-                            <i class="ph ph-phone"></i>
+                            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>
                             <span class="contact-label">Phone</span>
                             <span class="contact-value">(+966) 501200713</span>
                         </a>
                         <a href="https://wa.me/966501200713?text=Hi%20Wael%2C%20I%20saw%20your%20portfolio" class="contact-card contact-card-whatsapp" target="_blank" rel="noopener noreferrer">
-                            <i class="ph ph-whatsapp-logo"></i>
+                            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp-logo"/></svg>
                             <span class="contact-label">WhatsApp</span>
                             <span class="contact-value">Chat with me</span>
                         </a>
                         <a href="https://linkedin.com/in/wael-shaaban-426737191" class="contact-card" target="_blank" rel="noopener noreferrer">
-                            <i class="ph ph-linkedin-logo"></i>
+                            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin-logo"/></svg>
                             <span class="contact-label">LinkedIn</span>
                             <span class="contact-value">Wael Shaaban</span>
                         </a>
                         <a href="https://github.com/wael-shaaban" class="contact-card" target="_blank" rel="noopener noreferrer">
-                            <i class="ph ph-github-logo"></i>
+                            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github-logo"/></svg>
                             <span class="contact-label">GitHub</span>
                             <span class="contact-value">wael-shaaban</span>
                         </a>
                     </div>
                     <a href="mailto:shaabanw85@gmail.com" class="btn btn-primary btn-large">
-                        <i class="ph ph-paper-plane-tilt"></i> Say Hello
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-paper-plane-tilt"/></svg> Say Hello
                     </a>
                 </div>
             </div>
@@ -610,16 +633,16 @@ app.<span class="fn">Run</span>();</code></pre>
                 <p>Designed & Built by <strong>Wael Shaaban</strong></p>
                 <div class="footer-links">
                     <a href="https://github.com/wael-shaaban" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                        <i class="ph ph-github-logo"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github-logo"/></svg>
                     </a>
                     <a href="https://linkedin.com/in/wael-shaaban-426737191" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                        <i class="ph ph-linkedin-logo"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin-logo"/></svg>
                     </a>
                     <a href="https://wa.me/966501200713" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-                        <i class="ph ph-whatsapp-logo"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp-logo"/></svg>
                     </a>
                     <a href="mailto:shaabanw85@gmail.com" aria-label="Email">
-                        <i class="ph ph-envelope"></i>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-envelope"/></svg>
                     </a>
                 </div>
             </div>
@@ -632,7 +655,7 @@ app.<span class="fn">Run</span>();</code></pre>
        target="_blank"
        rel="noopener noreferrer"
        aria-label="Chat on WhatsApp">
-        <i class="ph-fill ph-whatsapp-logo"></i>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp-logo"/></svg>
         <span class="whatsapp-tooltip">Chat with me</span>
     </a>
 

@@ -63,6 +63,25 @@
 }
 
 /* ============================================
+   FONTS - self-hosted variable fonts (latin subset)
+   ============================================ */
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url('../assets/fonts/inter-latin.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 400 500;
+    font-display: swap;
+    src: url('../assets/fonts/jetbrains-mono-latin.woff2') format('woff2');
+}
+
+/* ============================================
    RESET & BASE
    ============================================ */
 *,
@@ -112,6 +131,22 @@ ul {
 strong {
     color: var(--text-primary);
     font-weight: 600;
+}
+
+/* Inline SVG icons (sized by the surrounding font-size) */
+.icon {
+    width: 1em;
+    height: 1em;
+    fill: currentColor;
+    flex-shrink: 0;
+    vertical-align: -0.125em;
+}
+
+.icon-sprite {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
 }
 
 /* Focus Styles */
@@ -633,6 +668,12 @@ button:focus-visible {
     z-index: 1;
 }
 
+.image-frame picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
 .image-frame img {
     width: 100%;
     height: 100%;
@@ -678,11 +719,9 @@ button:focus-visible {
     font-size: var(--text-sm);
 }
 
-.detail-item i {
+.detail-item .icon {
     color: var(--accent-primary);
     font-size: var(--text-lg);
-    width: 20px;
-    text-align: center;
 }
 
 /* ============================================
@@ -931,7 +970,7 @@ button:focus-visible {
     color: var(--text-muted);
 }
 
-.project-image-placeholder i {
+.project-image-placeholder .icon {
     font-size: 2.5rem;
     color: var(--accent-primary);
     opacity: 0.5;
@@ -1121,7 +1160,7 @@ button:focus-visible {
     box-shadow: 0 8px 30px rgba(124, 58, 237, 0.1);
 }
 
-.contact-card i {
+.contact-card .icon {
     font-size: var(--text-2xl);
     color: var(--accent-primary);
 }
@@ -1336,7 +1375,7 @@ button:focus-visible {
     border-color: #25D366;
     box-shadow: 0 8px 30px rgba(37, 211, 102, 0.18);
 }
-.contact-card-whatsapp i {
+.contact-card-whatsapp .icon {
     color: #25D366;
 }
 
@@ -1360,7 +1399,7 @@ button:focus-visible {
     animation: whatsapp-pulse 2.2s infinite;
 }
 
-.whatsapp-float i {
+.whatsapp-float .icon {
     font-size: 30px;
     line-height: 1;
     color: #ffffff;
@@ -1430,7 +1469,7 @@ button:focus-visible {
         width: 52px;
         height: 52px;
     }
-    .whatsapp-float i {
+    .whatsapp-float .icon {
         font-size: 28px;
     }
     .whatsapp-tooltip {
