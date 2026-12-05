@@ -90,52 +90,6 @@
 })();
 
 // ============================================
-// TYPING EFFECT
-// ============================================
-(function () {
-    var texts = [
-        '.NET Backend APIs',
-        'Cross-Platform Mobile Apps',
-        'Microservices Architectures',
-        'Blazor Web Applications'
-    ];
-
-    var element = document.getElementById('typing-text');
-    if (!element) return;
-
-    var textIndex = 0;
-    var charIndex = 0;
-    var isDeleting = false;
-
-    function typeEffect() {
-        var currentText = texts[textIndex];
-
-        if (isDeleting) {
-            element.textContent = currentText.substring(0, charIndex - 1);
-            charIndex--;
-        } else {
-            element.textContent = currentText.substring(0, charIndex + 1);
-            charIndex++;
-        }
-
-        var delay = isDeleting ? 40 : 80;
-
-        if (!isDeleting && charIndex === currentText.length) {
-            delay = 2000;
-            isDeleting = true;
-        } else if (isDeleting && charIndex === 0) {
-            isDeleting = false;
-            textIndex = (textIndex + 1) % texts.length;
-            delay = 500;
-        }
-
-        setTimeout(typeEffect, delay);
-    }
-
-    setTimeout(typeEffect, 1000);
-})();
-
-// ============================================
 // SMOOTH SCROLL (fallback for browsers without CSS smooth scroll)
 // ============================================
 (function () {

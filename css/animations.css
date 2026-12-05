@@ -31,19 +31,6 @@
 [data-delay="400"] { transition-delay: 400ms; }
 
 /* ============================================
-   TYPING CURSOR
-   ============================================ */
-.typing-cursor {
-    animation: blink 0.8s step-end infinite;
-    color: var(--accent-primary);
-    font-weight: 300;
-}
-
-@keyframes blink {
-    50% { opacity: 0; }
-}
-
-/* ============================================
    BADGE PULSE
    ============================================ */
 .badge-dot {
@@ -92,7 +79,7 @@
 /* ============================================
    HERO CONTENT STAGGER
    ============================================ */
-.hero-badge {
+.hero-availability {
     animation: fadeIn 0.6s ease 0.1s both;
 }
 
@@ -100,7 +87,7 @@
     animation: fadeIn 0.6s ease 0.2s both;
 }
 
-.hero-subtitle {
+.hero-stack {
     animation: fadeIn 0.6s ease 0.3s both;
 }
 
