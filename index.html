@@ -34,9 +34,8 @@
     <!-- Lets CSS hide scroll-reveal content only when JS is there to reveal it -->
     <script>document.documentElement.classList.add('js');</script>
 
-    <!-- Styles -->
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/animations.css">
+    <!-- Styles: minified from css/styles.css + css/animations.css by `npm run build` -->
+    <link rel="stylesheet" href="css/site.min.css">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -688,7 +687,7 @@ app.<span class="fn">Run</span>();</code></pre>
     </a>
 
     <!-- Scripts -->
-    <script src="js/main.js"></script>
-    <script src="js/scroll-animations.js"></script>
+    <!-- Minified from js/main.js + js/scroll-animations.js by `npm run build` -->
+    <script src="js/site.min.js" defer></script>
 </body>
 </html>

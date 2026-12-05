@@ -332,6 +332,9 @@ textarea:focus-visible {
 }
 
 .nav-logo {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     font-family: var(--font-mono);
     font-size: var(--text-xl);
     font-weight: 500;
@@ -355,7 +358,7 @@ textarea:focus-visible {
 .nav-menu {
     display: flex;
     align-items: center;
-    gap: var(--space-8);
+    gap: var(--space-2);
 }
 
 .nav-link {
@@ -364,15 +367,18 @@ textarea:focus-visible {
     color: var(--text-secondary);
     text-decoration: none;
     position: relative;
-    padding: var(--space-1) 0;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: var(--space-1) var(--space-3);
     transition: color var(--transition-fast);
 }
 
 .nav-link::after {
     content: '';
     position: absolute;
-    bottom: -2px;
-    left: 0;
+    bottom: 6px;
+    left: var(--space-3);
     width: 0;
     height: 2px;
     background: var(--accent-primary);
@@ -386,7 +392,7 @@ textarea:focus-visible {
 
 .nav-link:hover::after,
 .nav-link.active::after {
-    width: 100%;
+    width: calc(100% - 2 * var(--space-3));
 }
 
 /* Hamburger */
@@ -432,7 +438,7 @@ textarea:focus-visible {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    padding-top: var(--nav-height);
+    padding: calc(var(--nav-height) + var(--space-8)) 0 var(--space-12);
     position: relative;
     overflow: hidden;
 }
@@ -478,7 +484,7 @@ textarea:focus-visible {
 }
 
 .hero-content {
-    flex: 1;
+    flex: 1 1 560px;
     max-width: 600px;
 }
 
@@ -589,7 +595,7 @@ textarea:focus-visible {
 
 /* Code Window */
 .hero-visual {
-    flex: 1;
+    flex: 0 1 400px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -648,8 +654,6 @@ textarea:focus-visible {
 
 .code-content .kw { color: var(--accent-text); }
 .code-content .fn { color: #dcdcaa; }
-.code-content .str { color: var(--accent-tertiary); }
-.code-content .cm { color: var(--text-muted); }
 
 /* ============================================
    ABOUT
@@ -665,21 +669,6 @@ textarea:focus-visible {
     position: relative;
     width: 280px;
     height: 280px;
-}
-
-.image-placeholder {
-    width: 100%;
-    height: 100%;
-    background: var(--bg-secondary);
-    border: 1px solid var(--border-subtle);
-    border-radius: var(--border-radius-md);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--text-muted);
-    font-size: 4rem;
-    position: relative;
-    z-index: 1;
 }
 
 .image-frame picture {
@@ -1360,9 +1349,6 @@ textarea:focus-visible {
 
     .nav-link {
         font-size: var(--text-lg);
-        display: inline-flex;
-        align-items: center;
-        min-height: 44px;
         padding: var(--space-2) var(--space-4);
     }
 
@@ -1455,6 +1441,11 @@ textarea:focus-visible {
     .hero-cta {
         flex-direction: column;
         align-items: center;
+    }
+
+    /* keeps the three stack terms on one line down to 360px */
+    .hero-stack {
+        font-size: 0.8rem;
     }
 
     .btn {

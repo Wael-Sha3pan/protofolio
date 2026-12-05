@@ -1,0 +1,12 @@
+{
+  "name": "waelaleraky-portfolio",
+  "private": true,
+  "type": "module",
+  "description": "Static portfolio site. Edit css/styles.css, css/animations.css, js/main.js and js/scroll-animations.js, then run `npm run build` to refresh the minified files index.html loads.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
