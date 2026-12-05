@@ -7,7 +7,7 @@
     let ticking = false;
 
     function updateNavbar() {
-        const currentScroll = window.pageYOffset;
+        const currentScroll = window.scrollY;
 
         if (currentScroll > 50) {
             navbar.classList.add('scrolled');
@@ -72,19 +72,32 @@
     const navToggle = document.querySelector('.nav-toggle');
     const navMenu = document.querySelector('.nav-menu');
 
-    navToggle.addEventListener('click', function () {
-        var isOpen = navMenu.classList.toggle('open');
-        navToggle.classList.toggle('open');
-        navToggle.setAttribute('aria-expanded', isOpen);
+    function setOpen(isOpen) {
+        navMenu.classList.toggle('open', isOpen);
+        navToggle.classList.toggle('open', isOpen);
+        navToggle.setAttribute('aria-expanded', String(isOpen));
         document.body.style.overflow = isOpen ? 'hidden' : '';
+    }
+
+    navToggle.addEventListener('click', function () {
+        setOpen(!navMenu.classList.contains('open'));
     });
 
     navMenu.addEventListener('click', function (e) {
         if (e.target.classList.contains('nav-link')) {
-            navMenu.classList.remove('open');
-            navToggle.classList.remove('open');
-            navToggle.setAttribute('aria-expanded', 'false');
-            document.body.style.overflow = '';
+            setOpen(false);
         }
+    });
+
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && navMenu.classList.contains('open')) {
+            setOpen(false);
+            navToggle.focus();
+        }
+    });
+
+    // Leaving the mobile breakpoint with the menu open must not leave the page scroll-locked
+    window.matchMedia('(min-width: 769px)').addEventListener('change', function (e) {
+        if (e.matches) setOpen(false);
     });
 })();

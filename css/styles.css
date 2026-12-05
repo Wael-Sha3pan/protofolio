@@ -399,6 +399,10 @@ textarea:focus-visible {
     cursor: pointer;
     padding: var(--space-2);
     z-index: 1001;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
 }
 
 .hamburger-line {
@@ -596,7 +600,8 @@ textarea:focus-visible {
     border: 1px solid var(--border-subtle);
     border-radius: var(--border-radius-lg);
     overflow: hidden;
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
 }
 
@@ -1211,10 +1216,15 @@ textarea:focus-visible {
 
 .footer-links {
     display: flex;
-    gap: var(--space-4);
+    gap: var(--space-1);
 }
 
 .footer-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
     color: var(--text-muted);
     font-size: var(--text-xl);
     transition: color var(--transition-fast);
@@ -1222,6 +1232,13 @@ textarea:focus-visible {
 
 .footer-links a:hover {
     color: var(--accent-text);
+}
+
+/* Between tablet and desktop the code window would squeeze the hero copy */
+@media (max-width: 960px) {
+    .hero-visual {
+        display: none;
+    }
 }
 
 /* ============================================
@@ -1254,16 +1271,24 @@ textarea:focus-visible {
         justify-content: center;
         align-items: center;
         gap: var(--space-8);
-        transition: right var(--transition-slow);
+        transition: right var(--transition-slow), visibility 0s linear 400ms;
         border-left: 1px solid var(--border-subtle);
+        /* closed menu must not be reachable by keyboard or screen reader */
+        visibility: hidden;
     }
 
     .nav-menu.open {
         right: 0;
+        visibility: visible;
+        transition: right var(--transition-slow), visibility 0s;
     }
 
     .nav-link {
         font-size: var(--text-lg);
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: var(--space-2) var(--space-4);
     }
 
     /* Hero */
