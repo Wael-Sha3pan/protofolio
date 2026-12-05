@@ -122,6 +122,19 @@ button:focus-visible {
     border-radius: 2px;
 }
 
+/* Visually hidden, still read by screen readers */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 /* Skip Link */
 .skip-link {
     position: absolute;
@@ -924,45 +937,18 @@ button:focus-visible {
     min-height: 280px;
 }
 
-.project-overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(10, 10, 15, 0.75);
-    display: flex;
+.project-link {
+    display: inline-flex;
     align-items: center;
-    justify-content: center;
-    opacity: 0;
-    transition: opacity var(--transition-base);
+    gap: var(--space-2);
+    min-height: 44px;
+    margin-top: var(--space-3);
+    font-size: var(--text-sm);
+    font-weight: 500;
 }
 
-.project-card:hover .project-overlay {
-    opacity: 1;
-}
-
-.project-links {
-    display: flex;
-    gap: var(--space-4);
-}
-
-.project-links a {
-    width: 48px;
-    height: 48px;
-    border-radius: 50%;
-    background: var(--bg-secondary);
-    border: 1px solid var(--border-hover);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--text-primary);
-    font-size: var(--text-xl);
-    transition: all var(--transition-fast);
-}
-
-.project-links a:hover {
-    background: var(--accent-primary);
-    border-color: var(--accent-primary);
-    color: #fff;
-    transform: scale(1.1);
+.project-link:hover {
+    text-decoration: underline;
 }
 
 .project-info {

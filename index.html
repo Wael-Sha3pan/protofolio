@@ -327,13 +327,21 @@ app.<span class="fn">Run</span>();</code></pre>
                                     <i class="ph ph-map-pin"></i> Riyadh, Saudi Arabia
                                 </span>
                             </div>
+                            <!-- TODO (Wael): every bullet below is true to what the site already said,
+                                 but none has a metric yet. Replace each TODO with a real number;
+                                 delete the TODO if you have none. Do not publish guesses. -->
                             <ul class="timeline-details">
-                                <li>Developed and maintained the Facility Management System (FMS), an enterprise application for managing facilities, assets, and maintenance operations</li>
-                                <li>Built RESTful APIs using ASP.NET Core Web API to support mobile and web clients</li>
-                                <li>Developed cross-platform mobile application features using .NET MAUI for iOS and Android</li>
-                                <li>Designed and implemented database schemas and queries using SQL Server</li>
-                                <li>Integrated third-party APIs and services into the FMS platform</li>
-                                <li>Followed Agile development practices and used Git for version control</li>
+                                <!-- TODO metric: scale of FMS (sites, assets, users or work orders managed) -->
+                                <li>Build and maintain the Facility Management System (FMS), an enterprise platform for managing facilities, assets and maintenance operations.</li>
+                                <!-- TODO metric: number of endpoints/modules owned, or a response-time improvement -->
+                                <li>Design and ship RESTful endpoints in ASP.NET Core Web API that serve both the mobile and web clients.</li>
+                                <!-- TODO metric: features or releases shipped, store ratings, or active devices -->
+                                <li>Deliver cross-platform mobile features in .NET MAUI, releasing to iOS and Android from one C# codebase.</li>
+                                <!-- TODO metric: tables/data volume, or a query you made faster (before/after) -->
+                                <li>Design the SQL Server schemas and queries that back FMS data.</li>
+                                <!-- TODO: name the third-party systems integrated (payment, maps, notifications, ERP...) -->
+                                <li>Integrate third-party APIs and services into the FMS platform.</li>
+                                <li>Work in Agile sprints with Git-based version control.</li>
                             </ul>
                             <div class="timeline-tags">
                                 <span class="tag">ASP.NET Core</span>
@@ -364,21 +372,19 @@ app.<span class="fn">Run</span>();</code></pre>
                                 <i class="ph ph-graph"></i>
                                 <span>Microservices Architecture</span>
                             </div>
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="https://github.com/wael-shaaban" target="_blank" rel="noopener noreferrer" aria-label="View source code on GitHub">
-                                        <i class="ph ph-github-logo"></i>
-                                    </a>
-                                </div>
-                            </div>
                         </div>
                         <div class="project-info">
                             <span class="project-label">Featured Project</span>
+                            <!-- TODO (Wael): the title says "Restaurant Management" but the description says
+                                 e-commerce. Pick one so the card is consistent. -->
                             <h3 class="project-title">Mango &mdash; Restaurant Management</h3>
+                            <!-- TODO metric: number of services is listed (6); add anything measurable you have
+                                 (requests handled, test coverage, deployment setup). -->
                             <p class="project-description">
-                                A full microservices e-commerce platform with independent services for
-                                authentication, products, orders, coupons, rewards, and shopping cart.
-                                Features API Gateway routing via Ocelot and async messaging with RabbitMQ.
+                                Split an e-commerce platform into six independent ASP.NET Core services
+                                (authentication, products, orders, coupons, rewards and shopping cart),
+                                routed through an Ocelot API Gateway and decoupled with asynchronous
+                                RabbitMQ messaging.
                             </p>
                             <div class="project-tech">
                                 <span>Microservices</span>
@@ -387,6 +393,10 @@ app.<span class="fn">Run</span>();</code></pre>
                                 <span>RabbitMQ</span>
                                 <span>C#</span>
                             </div>
+                            <a class="project-link" href="https://github.com/wael-shaaban/Mango" target="_blank" rel="noopener noreferrer">
+                                <i class="ph ph-github-logo"></i> Source code<span class="visually-hidden"> for Mango (opens GitHub)</span>
+                            </a>
+
                         </div>
                     </article>
 
@@ -397,20 +407,13 @@ app.<span class="fn">Run</span>();</code></pre>
                                 <i class="ph ph-shopping-cart"></i>
                                 <span>Mobile POS</span>
                             </div>
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="https://github.com/wael-shaaban/POS" target="_blank" rel="noopener noreferrer" aria-label="View POS source code on GitHub">
-                                        <i class="ph ph-github-logo"></i>
-                                    </a>
-                                </div>
-                            </div>
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">POS Application</h3>
                             <p class="project-description">
-                                Cross-platform mobile e-commerce app supporting online and offline
-                                order processing with SQLite for local persistence and SQL Server
-                                for remote synchronization.
+                                Built a cross-platform .NET MAUI point-of-sale app that keeps processing
+                                orders offline: SQLite persists them on the device and SQL Server
+                                handles remote synchronization.
                             </p>
                             <div class="project-tech">
                                 <span>.NET MAUI</span>
@@ -418,6 +421,10 @@ app.<span class="fn">Run</span>();</code></pre>
                                 <span>SQLite</span>
                                 <span>SQL Server</span>
                             </div>
+                            <a class="project-link" href="https://github.com/wael-shaaban/POS" target="_blank" rel="noopener noreferrer">
+                                <i class="ph ph-github-logo"></i> Source code<span class="visually-hidden"> for POS Application (opens GitHub)</span>
+                            </a>
+
                         </div>
                     </article>
 
@@ -428,26 +435,22 @@ app.<span class="fn">Run</span>();</code></pre>
                                 <i class="ph ph-play"></i>
                                 <span>Streaming UI</span>
                             </div>
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="https://github.com/wael-shaaban" target="_blank" rel="noopener noreferrer" aria-label="View Netflix Clone on GitHub">
-                                        <i class="ph ph-github-logo"></i>
-                                    </a>
-                                </div>
-                            </div>
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Netflix Clone</h3>
                             <p class="project-description">
-                                Cross-platform mobile application replicating the Netflix streaming
-                                interface with REST API integration for dynamic content loading and
-                                media browsing.
+                                Recreated the Netflix browsing interface as a cross-platform .NET MAUI
+                                app, loading titles and media dynamically from a REST API.
                             </p>
                             <div class="project-tech">
                                 <span>.NET MAUI</span>
                                 <span>C#</span>
                                 <span>REST API</span>
                             </div>
+                            <a class="project-link" href="https://github.com/wael-shaaban/CloneNetflix" target="_blank" rel="noopener noreferrer">
+                                <i class="ph ph-github-logo"></i> Source code<span class="visually-hidden"> for Netflix Clone (opens GitHub)</span>
+                            </a>
+
                         </div>
                     </article>
 
@@ -458,20 +461,16 @@ app.<span class="fn">Run</span>();</code></pre>
                                 <i class="ph ph-storefront"></i>
                                 <span>Inventory System</span>
                             </div>
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="https://github.com/wael-shaaban" target="_blank" rel="noopener noreferrer" aria-label="View Grocery Management on GitHub">
-                                        <i class="ph ph-github-logo"></i>
-                                    </a>
-                                </div>
-                            </div>
                         </div>
                         <div class="project-info">
                             <h3 class="project-title">Grocery Management System</h3>
+                            <!-- TODO (Wael): add the repo link. Your GitHub has several grocery repos
+                                 (MygroceryApp, GerogercyApp, MyGrogercyAppDemo, GrocerrrrrryApp);
+                                 I did not guess which one this is. Copy a .project-link from another card. -->
                             <p class="project-description">
-                                Inventory and sales management application for a grocery store,
-                                built with ASP.NET Core MVC and SQL Server for full CRUD operations
-                                and reporting.
+                                Built an inventory and sales management app for a grocery store on
+                                ASP.NET Core MVC and SQL Server, covering full CRUD operations and
+                                reporting.
                             </p>
                             <div class="project-tech">
                                 <span>ASP.NET Core</span>
@@ -489,20 +488,15 @@ app.<span class="fn">Run</span>();</code></pre>
                                 <i class="ph ph-house-line"></i>
                                 <span>IoT Control</span>
                             </div>
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="https://github.com/wael-shaaban" target="_blank" rel="noopener noreferrer" aria-label="View Smart Home App on GitHub">
-                                        <i class="ph ph-github-logo"></i>
-                                    </a>
-                                </div>
-                            </div>
                         </div>
                         <div class="project-info">
                             <span class="project-label">Graduation Project</span>
                             <h3 class="project-title">Smart Home Application</h3>
+                            <!-- TODO (Wael): no public repo found for this one. Add a .project-link
+                                 if you publish it, and say which devices/protocol it talked to. -->
                             <p class="project-description">
-                                Cross-platform mobile app to control and automate smart home devices
-                                with real-time device communication and control features.
+                                Built a cross-platform .NET MAUI app that controls and automates smart
+                                home devices with real-time device communication.
                             </p>
                             <div class="project-tech">
                                 <span>.NET MAUI</span>
