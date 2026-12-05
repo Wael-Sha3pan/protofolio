@@ -113,7 +113,7 @@
 
     var status = form.querySelector('.form-status');
     var button = form.querySelector('button[type="submit"]');
-    var address = form.getAttribute('action').replace('mailto:', '');
+    var address = form.dataset.email;
 
     function say(message, isError) {
         status.textContent = message;
