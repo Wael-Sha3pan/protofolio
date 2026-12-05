@@ -746,6 +746,16 @@ button:focus-visible {
     color: var(--text-secondary);
 }
 
+.skill-category-wide {
+    grid-column: 1 / -1;
+}
+
+.skill-category-wide .skill-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--space-3) var(--space-8);
+}
+
 .skill-dot {
     width: 6px;
     height: 6px;
