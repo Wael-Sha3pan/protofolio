@@ -31,6 +31,9 @@
     <!-- Fonts (self-hosted) -->
     <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 
+    <!-- Lets CSS hide scroll-reveal content only when JS is there to reveal it -->
+    <script>document.documentElement.classList.add('js');</script>
+
     <!-- Styles -->
     <link rel="stylesheet" href="css/styles.css">
     <link rel="stylesheet" href="css/animations.css">
@@ -96,20 +99,20 @@
         <symbol id="i-whatsapp-logo" viewBox="0 0 256 256"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
     </svg>
     <!-- Skip Link -->
-    <a href="#about" class="skip-link">Skip to main content</a>
+    <a href="#main" class="skip-link">Skip to main content</a>
 
     <!-- ========== NAVIGATION ========== -->
-    <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <nav id="navbar" class="navbar" aria-label="Main navigation">
         <div class="nav-container">
             <a href="#hero" class="nav-logo">
                 <span class="logo-bracket">&lt;</span><span class="logo-name">WS</span><span class="logo-bracket">/&gt;</span>
             </a>
-            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
                 <span class="hamburger-line"></span>
             </button>
-            <ul class="nav-menu">
+            <ul class="nav-menu" id="nav-menu">
                 <li><a href="#about" class="nav-link">About</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
                 <li><a href="#experience" class="nav-link">Experience</a></li>
@@ -120,8 +123,9 @@
         </div>
     </nav>
 
+    <main id="main">
     <!-- ========== HERO ========== -->
-    <section id="hero" class="hero-section">
+    <section id="hero" class="hero-section" aria-labelledby="hero-title">
         <div class="hero-particles" aria-hidden="true"></div>
         <div class="hero-container">
             <div class="hero-content">
@@ -135,7 +139,7 @@
                         Riyadh, Saudi Arabia &middot; Open to remote and relocation
                     </span>
                 </div>
-                <h1 class="hero-title">
+                <h1 class="hero-title" id="hero-title">
                     <span class="hero-name">Wael Shaaban</span>
                     <span class="hero-role">.NET Software Engineer</span>
                 </h1>
@@ -158,13 +162,13 @@
                         <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin-logo"/></svg> LinkedIn
                     </a>
                 </div>
-                <div class="hero-tech-strip" aria-label="Core technologies">
-                    <span class="tech-chip">C#</span>
-                    <span class="tech-chip">ASP.NET Core</span>
-                    <span class="tech-chip">.NET MAUI</span>
-                    <span class="tech-chip">Blazor</span>
-                    <span class="tech-chip">Microservices</span>
-                </div>
+                <ul class="hero-tech-strip" aria-label="Core technologies">
+                    <li class="tech-chip">C#</li>
+                    <li class="tech-chip">ASP.NET Core</li>
+                    <li class="tech-chip">.NET MAUI</li>
+                    <li class="tech-chip">Blazor</li>
+                    <li class="tech-chip">Microservices</li>
+                </ul>
             </div>
             <div class="hero-visual" aria-hidden="true">
                 <div class="code-window">
@@ -194,7 +198,6 @@ app.<span class="fn">Run</span>();</code></pre>
         </div>
     </section>
 
-    <main>
         <!-- ========== ABOUT ========== -->
         <section id="about" class="section about-section">
             <div class="container">
@@ -407,7 +410,7 @@ app.<span class="fn">Run</span>();</code></pre>
                 <div class="projects-grid">
                     <!-- Featured: Mango Project -->
                     <article class="project-card featured" data-animate="fade-up">
-                        <div class="project-image">
+                        <div class="project-image" aria-hidden="true">
                             <div class="project-image-placeholder">
                                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-graph"/></svg>
                                 <span>Microservices Architecture</span>
@@ -442,7 +445,7 @@ app.<span class="fn">Run</span>();</code></pre>
 
                     <!-- POS Application -->
                     <article class="project-card" data-animate="fade-up" data-delay="100">
-                        <div class="project-image">
+                        <div class="project-image" aria-hidden="true">
                             <div class="project-image-placeholder">
                                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shopping-cart"/></svg>
                                 <span>Mobile POS</span>
@@ -470,7 +473,7 @@ app.<span class="fn">Run</span>();</code></pre>
 
                     <!-- Netflix Clone -->
                     <article class="project-card" data-animate="fade-up" data-delay="200">
-                        <div class="project-image">
+                        <div class="project-image" aria-hidden="true">
                             <div class="project-image-placeholder">
                                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-play"/></svg>
                                 <span>Streaming UI</span>
@@ -496,7 +499,7 @@ app.<span class="fn">Run</span>();</code></pre>
 
                     <!-- Grocery Management -->
                     <article class="project-card" data-animate="fade-up" data-delay="100">
-                        <div class="project-image">
+                        <div class="project-image" aria-hidden="true">
                             <div class="project-image-placeholder">
                                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-storefront"/></svg>
                                 <span>Inventory System</span>
@@ -523,7 +526,7 @@ app.<span class="fn">Run</span>();</code></pre>
 
                     <!-- Smart Home -->
                     <article class="project-card" data-animate="fade-up" data-delay="200">
-                        <div class="project-image">
+                        <div class="project-image" aria-hidden="true">
                             <div class="project-image-placeholder">
                                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-house-line"/></svg>
                                 <span>IoT Control</span>
@@ -654,7 +657,7 @@ app.<span class="fn">Run</span>();</code></pre>
        class="whatsapp-float"
        target="_blank"
        rel="noopener noreferrer"
-       aria-label="Chat on WhatsApp">
+       aria-label="Chat with me on WhatsApp">
         <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-whatsapp-logo"/></svg>
         <span class="whatsapp-tooltip">Chat with me</span>
     </a>

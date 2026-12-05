@@ -10,10 +10,12 @@
 
     --text-primary: #e4e4e7;
     --text-secondary: #a1a1aa;
-    --text-muted: #71717a;
+    --text-muted: #9a9aa6; /* 4.5:1+ on every background in use */
 
     --accent-primary: #7c3aed;
-    --accent-hover: #8b5cf6;
+    --accent-hover: #6d28d9; /* hover fill behind white text */
+    --accent-text: #a78bfa; /* purple for text and icons on dark: 7:1 */
+    --accent-text-hover: #c4b5fd;
     --accent-glow: rgba(124, 58, 237, 0.3);
     --accent-secondary: #06b6d4;
     --accent-tertiary: #10b981;
@@ -109,13 +111,13 @@ body {
 }
 
 a {
-    color: var(--accent-primary);
+    color: var(--accent-text);
     text-decoration: none;
     transition: color var(--transition-fast);
 }
 
 a:hover {
-    color: var(--accent-hover);
+    color: var(--accent-text-hover);
 }
 
 img {
@@ -151,8 +153,10 @@ strong {
 
 /* Focus Styles */
 a:focus-visible,
-button:focus-visible {
-    outline: 2px solid var(--accent-primary);
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--accent-text-hover);
     outline-offset: 3px;
     border-radius: 2px;
 }
@@ -222,7 +226,7 @@ button:focus-visible {
     font-family: var(--font-mono);
     font-size: var(--text-xl);
     font-weight: 400;
-    color: var(--accent-primary);
+    color: var(--accent-text);
 }
 
 /* ============================================
@@ -259,14 +263,14 @@ button:focus-visible {
 
 .btn-outline {
     background: transparent;
-    color: var(--accent-primary);
-    border-color: var(--accent-primary);
+    color: var(--accent-text);
+    border-color: var(--accent-text);
 }
 
 .btn-outline:hover {
     background: rgba(124, 58, 237, 0.1);
-    color: var(--accent-hover);
-    border-color: var(--accent-hover);
+    color: var(--accent-text-hover);
+    border-color: var(--accent-text-hover);
     transform: translateY(-2px);
 }
 
@@ -312,6 +316,11 @@ button:focus-visible {
     transform: translateY(-100%);
 }
 
+/* Never hide the bar while keyboard focus is inside it */
+.navbar.hidden:focus-within {
+    transform: none;
+}
+
 .nav-container {
     max-width: var(--container-max);
     margin: 0 auto;
@@ -332,11 +341,11 @@ button:focus-visible {
 }
 
 .nav-logo:hover {
-    color: var(--accent-primary);
+    color: var(--accent-text);
 }
 
 .logo-bracket {
-    color: var(--accent-primary);
+    color: var(--accent-text);
 }
 
 .logo-name {
@@ -372,7 +381,7 @@ button:focus-visible {
 
 .nav-link:hover,
 .nav-link.active {
-    color: var(--accent-primary);
+    color: var(--accent-text);
 }
 
 .nav-link:hover::after,
@@ -570,7 +579,7 @@ button:focus-visible {
 }
 
 .tech-chip:hover {
-    color: var(--accent-primary);
+    color: var(--accent-text);
     border-color: var(--accent-primary);
 }
 
@@ -632,7 +641,7 @@ button:focus-visible {
     font-family: inherit;
 }
 
-.code-content .kw { color: var(--accent-primary); }
+.code-content .kw { color: var(--accent-text); }
 .code-content .fn { color: #dcdcaa; }
 .code-content .str { color: var(--accent-tertiary); }
 .code-content .cm { color: var(--text-muted); }
@@ -720,7 +729,7 @@ button:focus-visible {
 }
 
 .detail-item .icon {
-    color: var(--accent-primary);
+    color: var(--accent-text);
     font-size: var(--text-lg);
 }
 
@@ -761,7 +770,7 @@ button:focus-visible {
     justify-content: center;
     background: rgba(124, 58, 237, 0.1);
     border-radius: var(--border-radius-sm);
-    color: var(--accent-primary);
+    color: var(--accent-text);
     font-size: var(--text-xl);
 }
 
@@ -864,7 +873,7 @@ button:focus-visible {
 
 .timeline-company {
     font-size: var(--text-base);
-    color: var(--accent-primary);
+    color: var(--accent-text);
     font-weight: 500;
 }
 
@@ -972,7 +981,7 @@ button:focus-visible {
 
 .project-image-placeholder .icon {
     font-size: 2.5rem;
-    color: var(--accent-primary);
+    color: var(--accent-text);
     opacity: 0.5;
 }
 
@@ -1007,7 +1016,7 @@ button:focus-visible {
 .project-label {
     font-family: var(--font-mono);
     font-size: var(--text-xs);
-    color: var(--accent-primary);
+    color: var(--accent-text);
     text-transform: uppercase;
     letter-spacing: 0.05em;
     display: block;
@@ -1076,7 +1085,7 @@ button:focus-visible {
     justify-content: center;
     background: rgba(124, 58, 237, 0.1);
     border-radius: var(--border-radius-md);
-    color: var(--accent-primary);
+    color: var(--accent-text);
     font-size: var(--text-2xl);
     margin-bottom: var(--space-4);
 }
@@ -1091,7 +1100,7 @@ button:focus-visible {
 .edu-subtitle {
     display: block;
     font-size: var(--text-sm);
-    color: var(--accent-primary);
+    color: var(--accent-text);
     font-weight: 500;
     margin-bottom: var(--space-3);
 }
@@ -1162,7 +1171,7 @@ button:focus-visible {
 
 .contact-card .icon {
     font-size: var(--text-2xl);
-    color: var(--accent-primary);
+    color: var(--accent-text);
 }
 
 .contact-label {
@@ -1212,7 +1221,7 @@ button:focus-visible {
 }
 
 .footer-links a:hover {
-    color: var(--accent-primary);
+    color: var(--accent-text);
 }
 
 /* ============================================

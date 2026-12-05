@@ -88,27 +88,3 @@
         }
     });
 })();
-
-// ============================================
-// SMOOTH SCROLL (fallback for browsers without CSS smooth scroll)
-// ============================================
-(function () {
-    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-        anchor.addEventListener('click', function (e) {
-            var targetId = this.getAttribute('href');
-            if (targetId === '#') return;
-
-            var target = document.querySelector(targetId);
-            if (target) {
-                e.preventDefault();
-                var navHeight = document.getElementById('navbar').offsetHeight;
-                var targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
-
-                window.scrollTo({
-                    top: targetPosition,
-                    behavior: 'smooth'
-                });
-            }
-        });
-    });
-})();
