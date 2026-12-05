@@ -590,9 +590,9 @@ app.<span class="fn">Run</span>();</code></pre>
                 </h2>
                 <div class="contact-content" data-animate="fade-up" data-delay="100">
                     <p class="contact-description">
-                        I'm currently open to new opportunities and would love to hear about roles
-                        involving .NET backend development, mobile development, or microservices
-                        architecture. Feel free to reach out!
+                        Hiring for a .NET backend, .NET MAUI or microservices role? I'm based in
+                        Riyadh and open to remote work and relocation. Email is the fastest way to
+                        reach me.
                     </p>
                     <div class="contact-methods">
                         <a href="mailto:shaabanw85@gmail.com" class="contact-card">
@@ -621,9 +621,34 @@ app.<span class="fn">Run</span>();</code></pre>
                             <span class="contact-value">wael-shaaban</span>
                         </a>
                     </div>
-                    <a href="mailto:shaabanw85@gmail.com" class="btn btn-primary btn-large">
-                        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-paper-plane-tilt"/></svg> Say Hello
-                    </a>
+                    <!-- TODO (Wael): paste your Formspree endpoint into data-endpoint below,
+                         e.g. data-endpoint="https://formspree.io/f/abcdwxyz".
+                         While it is empty the form opens the visitor's email app with the
+                         message pre-filled, so it already works without any service. -->
+                    <form class="contact-form" id="contact-form" data-endpoint=""
+                          action="mailto:shaabanw85@gmail.com" method="post" enctype="text/plain">
+                        <h3 class="contact-form-title">Or send a message</h3>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="cf-name">Name</label>
+                                <input id="cf-name" name="name" type="text" autocomplete="name" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="cf-email">Email</label>
+                                <input id="cf-email" name="email" type="email" autocomplete="email" required>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="cf-message">Message</label>
+                            <textarea id="cf-message" name="message" rows="5" required></textarea>
+                        </div>
+                        <!-- Honeypot for bots; humans never see it -->
+                        <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-paper-plane-tilt"/></svg> Send message
+                        </button>
+                        <p class="form-status" role="status" aria-live="polite"></p>
+                    </form>
                 </div>
             </div>
         </section>
